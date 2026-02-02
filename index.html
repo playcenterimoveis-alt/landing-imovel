@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seu Apartamento Próprio | Play Center Imóveis LTDA</title>
+
+  <style>
+    :root {
+      --primary: #0A3D62;
+      --secondary: #FBC531;
+      --text: #1e1e1e;
+      --bg: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section {
+      padding: 50px 0;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.3;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #25d366;
+      color: #fff;
+      padding: 16px 28px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(to right, var(--primary), #0c4b78);
+      color: white;
+      text-align: center;
+      padding: 80px 0;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* FILTRO */
+    .filter {
+      background: #f4f4f4;
+    }
+
+    .filter ul {
+      list-style: none;
+      margin-top: 20px;
+    }
+
+    .filter li {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    /* BENEFÍCIOS */
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .benefit-box {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* OFERTA */
+    .offer {
+      background: #fff8e1;
+      text-align: center;
+    }
+
+    .offer h2 {
+      margin-bottom: 15px;
+    }
+
+    /* PROVA SOCIAL */
+    .testimonial {
+      background: #f9f9f9;
+      text-align: center;
+      font-style: italic;
+    }
+
+    /* AUTORIDADE */
+    .authority {
+      text-align: center;
+    }
+
+    /* CTA FIXO */
+    .cta-fixed {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: #25d366;
+      text-align: center;
+      padding: 12px;
+      z-index: 999;
+    }
+
+    .cta-fixed a {
+      color: #fff;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1>Seu apartamento próprio com parcelas menores que o aluguel</h1>
+      <p>
+        Descubra como conquistar seu imóvel em Goiânia ou Aparecida de Goiânia
+        com entrada facilitada e financiamento pelo Minha Casa Minha Vida.
+      </p>
+      <a class="btn" href="https://wa.me/5562991034191" target="_blank">
+        Quero saber valores no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- FILTRO -->
+  <section class="filter">
+    <div class="container">
+      <h2>Essa oportunidade é para você que:</h2>
+      <ul>
+        <li>✔ Quer sair do aluguel</li>
+        <li>✔ Trabalha com renda formal ou informal</li>
+        <li>✔ Busca financiamento acessível</li>
+        <li>✔ Quer segurança para sua família</li>
+      </ul>
+
+      <h3 style="margin-top:30px;">Não indicado para quem:</h3>
+      <ul>
+        <li>✖ Procura aluguel</li>
+        <li>✖ Busca imóveis de alto padrão</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section>
+    <div class="container">
+      <h2>Por que esse imóvel é ideal para você?</h2>
+
+      <div class="benefits">
+        <div class="benefit-box">🏡 Condomínio fechado com segurança</div>
+        <div class="benefit-box">📍 Localização estratégica</div>
+        <div class="benefit-box">💰 Entrada facilitada</div>
+        <div class="benefit-box">🏦 Possibilidade de subsídio</div>
+        <div class="benefit-box">📈 Excelente valorização</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section class="offer">
+    <div class="container">
+      <h2>Condições facilitadas</h2>
+      <p>💸 Entrada a partir de <strong>R$ 1.000,00</strong></p>
+      <p>📅 Parcelas a partir de <strong>R$ 499,99</strong></p>
+      <p>🏦 Financiamento pelo <strong>Minha Casa Minha Vida</strong></p>
+
+      <a class="btn" href="https://wa.me/5562991034191" target="_blank">
+        Simular meu financiamento agora
+      </a>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL -->
+  <section class="testimonial">
+    <div class="container">
+      <p>
+        “Eu achava que nunca conseguiria sair do aluguel, hoje estou no meu
+        apartamento com parcelas que cabem no bolso.”
+      </p>
+    </div>
+  </section>
+
+  <!-- AUTORIDADE -->
+  <section class="authority">
+    <div class="container">
+      <h3>Rafael Maciel – Corretor de Imóveis</h3>
+      <p>CRECI 28.523</p>
+      <p>Atendimento em Goiânia e Aparecida de Goiânia</p>
+    </div>
+  </section>
+
+  <!-- CTA FIXO -->
+  <div class="cta-fixed">
+    <a href="https://wa.me/5562991034191" target="_blank">
+      Falar com um corretor no WhatsApp
+    </a>
+  </div>
+
+</body>
+</html>
